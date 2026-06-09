@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "964461315188",
+    "project_id": "news-reader-app-2026",
+    "storage_bucket": "news-reader-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964461315188:android:ea7ea5be02d2fc2594bd21",
+        "android_client_info": {
+          "package_name": "com.example.new_apps_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3ao4J-w4H61N_YLeeuRkjM0YE8zhHqHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964461315188:android:861936f8a99d54c094bd21",
+        "android_client_info": {
+          "package_name": "com.example.news_reader_web_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3ao4J-w4H61N_YLeeuRkjM0YE8zhHqHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

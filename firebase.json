@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "news-reader-app-2026",
+          "appId": "1:964461315188:android:ea7ea5be02d2fc2594bd21",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "news-reader-app-2026",
+          "configurations": {
+            "android": "1:964461315188:android:ea7ea5be02d2fc2594bd21",
+            "ios": "1:964461315188:ios:6b0231d2fbcd50b594bd21",
+            "macos": "1:964461315188:ios:6b0231d2fbcd50b594bd21",
+            "web": "1:964461315188:web:5cb659c82f62cdb994bd21",
+            "windows": "1:964461315188:web:a6fe1b565082b43194bd21"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
